@@ -1,35 +1,42 @@
 
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { ReactNode } from "react";
+
 import "./globals.css";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import Header from "./src/components/header";
+import Footer from "./src/components/footer";
 
 export const metadata: Metadata = {
-  title: "RecoveryX",
-  description: "RecoveryX - Your Recovery Journey Starts Here",
+  title: {
+    default: "RecoveryX | Resolve. Recover. Rebuild.",
+    template: "%s | RecoveryX",
+  },
+  description:
+    "RecoveryX supports banks, NBFCs and fintechs with structured, transparent and compliance-first collection and recovery solutions.",
+  keywords: [
+    "RecoveryX",
+    "Loan Recovery",
+    "Debt Collection",
+    "Bank Recovery Services",
+    "NBFC Collection Services",
+    "Tele-calling Recovery",
+    "Field Recovery",
+  ],
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-screen flex flex-col">
-        {children}
+    <html lang="en">
+      <body className="min-h-screen flex flex-col antialiased">
+        <Header />
+
+        <main className="flex-1">{children}</main>
+
+        <Footer />
       </body>
     </html>
   );

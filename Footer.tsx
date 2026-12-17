@@ -1,10 +1,10 @@
 const footerLinks = [
-  { label: "About", href: "#about" },
-  { label: "Who we serve", href: "#clients" },
-  { label: "Services", href: "#services" },
-  { label: "Compliance", href: "#compliance" },
-  { label: "Empanelment", href: "#empanelment" },
-  { label: "Careers", href: "#careers" },
+  { label: "About", href: "/about" },
+  { label: "Who we serve", href: "/clients" },
+  { label: "Services", href: "/services" },
+  // { label: "Compliance", href: "/compliance" },
+  // { label: "Empanelment", href: "/empanelment" },
+  { label: "Careers", href: "/careers" },
 ];
 
 export default function Footer() {

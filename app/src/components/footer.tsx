@@ -141,12 +141,12 @@
 
 
 const footerLinks = [
-  { label: "About RecoveryX", href: "#about" },
-  { label: "Who We Serve", href: "#clients" },
-  { label: "Our Services", href: "#services" },
-  { label: "Compliance", href: "#compliance" },
-  { label: "Empanelment", href: "#empanelment" },
-  { label: "Careers", href: "#careers" },
+ { label: "About", href: "/about" },
+  { label: "Who We Serve", href: "/clients" },
+  { label: "Services", href: "/services" },
+  // { label: "Compliance", href: "/compliance" },
+  // { label: "Empanelment", href: "/empanelment" },
+  { label: "Careers", href: "/careers" },
 ];
 
 export default function Footer() {
@@ -175,7 +175,7 @@ export default function Footer() {
           </div>
 
           <a
-            href="#contact"
+            href="/contact"
             className="group inline-flex w-fit items-center gap-7 border border-[#B18C5B]/60 px-6 py-5 text-[10px] font-bold uppercase tracking-[1.5px] text-[#F6F4EF] transition-all duration-300 hover:border-[#B18C5B] hover:bg-[#B18C5B] hover:text-[#202720]"
           >
             Empanel With Us
@@ -252,7 +252,7 @@ export default function Footer() {
             </h4>
 
             <a
-              href="#contact"
+              href="/contact"
               className="mt-7 inline-flex items-center gap-3 text-[11px] font-bold uppercase tracking-[1.5px] text-[#C5A77B] transition-colors hover:text-white"
             >
               Start a Conversation

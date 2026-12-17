@@ -12,14 +12,14 @@ import ContactSection from "./src/components/ContactSection";
 export default function Home() {
   return (
     <>
-    <Header/>
+  
     <HeroSection/>
     <BankingPartners/>
     <RecoveryConversation/>
     <RecoveryServices/>
     <LoanCategories/>
     <ContactSection/>
-    <Footer/>
+   
    
     
     </>
